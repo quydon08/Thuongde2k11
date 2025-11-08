@@ -1,0 +1,5 @@
+{
+  "name": "SafeSpace Vietnam",
+  "description": "An anonymous and safe space for students in Vietnam to share feelings, seek advice, track their mood, and explore career paths. Features include a diary, mood board, career forum, and portfolio builder, all running locally in the browser.",
+  "requestFramePermissions": []
+}
